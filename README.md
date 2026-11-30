@@ -6,9 +6,10 @@
 
 Graduated in Systems Analysis and Development. Currently working on a Bachelor of Information Systems. Improving to be a developer who knows about all the focus areas, like Database Management, Cybersecurity, Back-end Development, and others.
 
-- 📘Studying Java
+- 📘Studying Cybersegurity
 - 📙Javascript
 - 📕PostgreSQL
+- 📘Java
 
 <div>
   <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="git" width="40" height="40"/>&nbsp;
